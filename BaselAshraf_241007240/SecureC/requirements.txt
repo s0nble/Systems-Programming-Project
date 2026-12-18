@@ -1,0 +1,7 @@
+# SecureC uses only the Python 3 standard library (tkinter included).
+# Nothing to install for running the program or the tests.
+#
+# Only needed to rebuild the documents in docs/ (optional):
+# python-docx
+# python-pptx
+# reportlab
